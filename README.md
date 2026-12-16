@@ -1,23 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:312e81,100:9333ea&text=Minender's%20Portfolio&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Code.%20Create.%20Build.%20Grow.&descAlignY=65&descSize=18" width="100%" />
+# 👨‍💻 Chiluka Minender
 
 ### Python Developer | Full-Stack Developer | Software Engineer
 
-A personal portfolio showcasing my projects, technical skills, development journey, and open-source contributions.
+Building practical applications. Exploring new technologies. Improving every day.
 
 <br/>
 
 <a href="https://minender-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/🌐_Explore_Portfolio-Live_Demo-7c3aed?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Now-6C63FF?style=for-the-badge" />
 </a>
-
 <a href="https://github.com/ChilukaMinender">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
-
 <a href="https://www.linkedin.com/in/chiluka-minender">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 </div>
@@ -38,51 +36,64 @@ I enjoy turning ideas into functional applications, solving programming problems
 
 ## 🚀 Featured Projects
 
-Here are some projects I've worked on:
+### 01. FarmDirect
 
-### 1. FarmDirect
 A Django-based farm-to-customer marketplace connecting farmers directly with customers.
 
-**Tech:** Python, Django, MySQL, HTML, CSS, JavaScript
+**Tech Stack:** Python · Django · MySQL · HTML · CSS · JavaScript
 
 - User authentication and dashboards
 - Product management and search
-- Shopping cart, checkout and order management
+- Shopping cart and checkout
+- Order management and cancellation
 
-[Live Demo](https://farmdirect-rkk8.onrender.com) · [Source Code](https://github.com/ChilukaMinender/FarmDirect)
+🔗 [Live Demo](https://farmdirect-rkk8.onrender.com) | [Source Code](https://github.com/ChilukaMinender/FarmDirect)
 
-### 2. Credit EMI Studio
+---
+
+### 02. Credit EMI Studio
+
 A responsive loan EMI calculator built with React, featuring interactive repayment visualizations.
 
-**Tech:** React, JavaScript, Vite, Recharts
+**Tech Stack:** React · JavaScript · Vite · Recharts
 
 - Real-time EMI calculations
 - Input validation and zero-interest handling
 - Interactive principal and interest breakdown
+- Responsive user interface
 
-[Live Demo](https://credit-emi-studio.vercel.app) · [Source Code](https://github.com/ChilukaMinender/credit-emi-studio)
+🔗 [Live Demo](https://credit-emi-studio.vercel.app) | [Source Code](https://github.com/ChilukaMinender/credit-emi-studio)
 
-### 3. CareerCraft AI
+---
+
+### 03. CareerCraft AI
+
 An AI-powered resume builder that helps users create professional resumes.
 
-**Tech:** Python, Flask, JavaScript, Google Gemini API
+**Tech Stack:** Python · Flask · JavaScript · Google Gemini API
 
 - AI-generated resume summaries
 - Live resume preview
-- Multiple templates and PDF downloads
+- Multiple resume templates
+- PDF resume downloads
+- Dark and light themes
 
-[Live Demo](https://6a19c04-glistening-rolypoly-a5b98a.netlify.app/) · [Source Code](https://github.com/ChilukaMinender/careercraft-ai)
+🔗 [Live Demo](https://6a19c04-glistening-rolypoly-a5b98a.netlify.app/) | [Source Code](https://github.com/ChilukaMinender/careercraft-ai)
 
-### 4. Nexu Task Manager
+---
+
+### 04. Nexu Task Manager
+
 A Flutter-based task management application with local data storage.
 
-**Tech:** Flutter, Dart, SharedPreferences
+**Tech Stack:** Flutter · Dart · SharedPreferences
 
 - Add, edit and delete tasks
 - Track pending and completed tasks
-- Search and task dashboard
+- Search functionality
+- Task dashboard
 
-[Source Code](https://github.com/ChilukaMinender/nexu-task-manager)
+🔗 [Source Code](https://github.com/ChilukaMinender/nexu-task-manager)
 
 ## 🛠️ Technical Skills
 
@@ -95,12 +106,12 @@ A Flutter-based task management application with local data storage.
 | Mobile Development | Flutter, Dart (Basic) |
 | Tools | Git, GitHub, VS Code |
 
-## 🌟 Open Source
+## 🌟 Open Source Contributions
 
 I believe contributing to open-source projects is a great way to learn, collaborate, and improve software.
 
 - Contributed to the Clipy open-source project.
-- Documentation Pull Request [#54](https://github.com/clipy-recorder/clipy/pull/54) merged.
+- Documentation Pull Request [#54](https://github.com/clipy-recorder/clipy/pull/54) successfully merged.
 
 ## 📊 GitHub Activity
 
@@ -112,14 +123,14 @@ I believe contributing to open-source projects is a great way to learn, collabor
 
 </div>
 
-## 📬 Let's Connect
+## 📬 Connect With Me
 
 I'm always interested in connecting with developers, exploring opportunities, and collaborating on meaningful projects.
 
-- **Portfolio:** https://minender-portfolio.netlify.app/
-- **LinkedIn:** https://www.linkedin.com/in/chiluka-minender
-- **GitHub:** https://github.com/ChilukaMinender
-- **Email:** mininani73374@gmail.com
+- 🌐 **Portfolio:** [minender-portfolio.netlify.app](https://minender-portfolio.netlify.app/)
+- 💼 **LinkedIn:** [Chiluka Minender](https://www.linkedin.com/in/chiluka-minender)
+- 🐙 **GitHub:** [ChilukaMinender](https://github.com/ChilukaMinender)
+- 📧 **Email:** [mininani73374@gmail.com](mailto:mininani73374@gmail.com)
 
 ---
 
